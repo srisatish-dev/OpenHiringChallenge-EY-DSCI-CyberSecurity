@@ -10,14 +10,14 @@
 ```text
 OpenHiringChallenge-EY-DSCI-CyberSecurity/
 ├── README.md
-└── Week-1/
+└── week_01/
     ├── README.md
-    ├── Day-1/   # Computing & digital safety baseline
-    ├── Day-2/   # Approved tools & lab safety rules
-    ├── Day-3/   # Hardware, OS, and file basics
-    ├── Day-4/   # PowerShell CLI & file integrity check
-    ├── Day-5/   # Week 1 project log
-    └── evidence/
+    ├── day_01_baseline/       # Computing & digital safety baseline
+    ├── day_02_setup/          # Approved tools & lab safety rules
+    ├── day_03_system_basics/  # Hardware, OS, and file basics
+    ├── day_04_cli_practice/   # PowerShell CLI & file integrity check
+    ├── day_05_summary/        # Week 1 journal
+    └── artifacts/             # Execution outputs and screenshots
 ```
 
 ---
@@ -26,19 +26,19 @@ OpenHiringChallenge-EY-DSCI-CyberSecurity/
 
 | Day | Topic | Files | Status |
 | :--- | :--- | :--- | :--- |
-| Day 1 | Computing & Digital Safety | `computing_and_safety_baseline.md`, `digital_safety_checklist.md` | Done |
-| Day 2 | Tools & Lab Safety | `approved_tools_setup.md`, `lab_safety_rules.md` | Done |
-| Day 3 | Hardware, OS & Files | `hardware_and_os_basics.md`, `system_inventory.ps1` | Done |
-| Day 4 | CLI & File Navigation | `cli_file_navigation.ps1` | Done |
-| Day 5 | Project Log | `project_log.md` | Done |
+| Day 1 | Computing & Digital Safety | `safety_fundamentals.md`, `security_habits.md` | Done |
+| Day 2 | Tools & Lab Safety | `local_utilities.md`, `ethics_and_rules.md` | Done |
+| Day 3 | Hardware, OS & Files | `os_hardware_notes.md`, `host_info.ps1` | Done |
+| Day 4 | CLI & File Navigation | `sandbox_file_ops.ps1` | Done |
+| Day 5 | Weekly Journal | `weekly_journal.md` | Done |
 
 ---
 
 ## Quick Run
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File "Week-1/Day-3/system_inventory.ps1"
-powershell -ExecutionPolicy Bypass -File "Week-1/Day-4/cli_file_navigation.ps1"
+powershell -ExecutionPolicy Bypass -File "week_01/day_03_system_basics/host_info.ps1"
+powershell -ExecutionPolicy Bypass -File "week_01/day_04_cli_practice/sandbox_file_ops.ps1"
 ```
 
 **Tools:** Windows PowerShell 5.1 · Git · VS Code
