@@ -1,0 +1,6 @@
+Write-Output "Day 2: Approved Tools Verification"
+Write-Output "PowerShell : $($PSVersionTable.PSVersion)"
+Write-Output "Git        : $(git --version)"
+Write-Output "Python     : $(python --version)"
+Write-Output "FileHash   : $((Get-Command Get-FileHash).Name) ready"
+Write-Output "CIM Info   : $((Get-Command Get-CimInstance).Name) ready"

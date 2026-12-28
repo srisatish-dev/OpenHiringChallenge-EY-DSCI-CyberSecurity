@@ -1,7 +1,0 @@
-﻿Week 1 Day 1 & Day 2 Deliverables Verified
-----------------------------------------
-- computing_and_safety_baseline.md : Present
-- digital_safety_checklist.md      : Present
-- approved_tools_setup.md          : Present
-- lab_safety_rules.md              : Present
-- project_log.md                   : Present

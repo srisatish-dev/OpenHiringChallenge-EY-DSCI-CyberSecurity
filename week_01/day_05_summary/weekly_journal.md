@@ -1,23 +1,22 @@
-# Day 5: Week 1 Project Log & Baseline Results
+# Week 1 Project Log & Baseline Results
 
-**Challenge:** Challenge 23 – Cyber Security Hackathon (EY + DSCI)  
-**Domain:** Domain 3 – Emerging Technologies  
+**Challenge:** Challenge 23: Cyber Security Hackathon  
+**Organizer:** EY + DSCI | **Domain:** Domain 3 – Emerging Technologies  
 **Week:** Week 1 (Days 1–5)
 
-## Weekly Project Log
-| Day | Activity | Deliverable | Status |
+## Daily Project Log
+| Day | Task Completed | Evidence / Files | Status |
 | :--- | :--- | :--- | :--- |
-| Day 1 | Computing & digital safety baseline assessment | `computing_and_safety_baseline.md`, `digital_safety_checklist.md` | Completed |
-| Day 2 | Approved tools verification & lab safety rules | `approved_tools_setup.md`, `lab_safety_rules.md` | Completed |
-| Day 3 | Hardware, OS, and file-system basics | `hardware_and_os_basics.md`, `system_inventory.ps1` | Completed & Tested |
-| Day 4 | Command-line navigation & SHA-256 integrity check | `cli_file_navigation.ps1` | Completed & Tested |
-| Day 5 | Project log & baseline results consolidation | `project_log.md` | Completed |
+| Day 1 | Baseline assessment in computing & digital safety | `safety_fundamentals.md`, `security_habits.md`, `day1_notes.md` | Done |
+| Day 2 | Approved tools verification & lab safety rules | `verify_tools.ps1`, `local_utilities.md`, `ethics_and_rules.md` | Done |
+| Day 3 | Computer hardware, OS & file basics | `os_hardware_notes.md`, `host_info.ps1` | Done |
+| Day 4 | Command-line navigation & SHA-256 integrity check | `sandbox_file_ops.ps1`, `day4_reflection.md` | Done |
+| Day 5 | Project log & baseline results consolidation | `weekly_journal.md` | Done |
 
-## Baseline Assessment Summary
-- **Computing & OS Knowledge:** Verified local hardware/OS metrics safely via `Get-CimInstance`.
-- **Digital Safety:** Reviewed MFA, password hygiene, CIA triad, and strict authorization-only lab rules.
-- **CLI Proficiency:** Practised PowerShell directory creation, file copying, recursive listing, and `Get-FileHash` SHA-256 verification inside a temporary sandbox.
+## Baseline Results Summary
+- **Computing & Digital Safety:** Reviewed CPU, RAM, storage, OS, NTFS, CIA triad, MFA, encryption, and phishing awareness.
+- **Approved Tools & Safety:** Verified PowerShell 5.1, Git, Python, and built-in cmdlets (`Get-FileHash`, `Get-CimInstance`) under strict authorization-only lab rules.
+- **Hands-on CLI & System Basics:** Executed `host_info.ps1` for read-only hardware/OS inspection and `sandbox_file_ops.ps1` for isolated directory/file navigation and SHA-256 verification.
 
-## Next Steps (Week 2)
-- Study IP addressing, DNS, ports, and HTTP/HTTPS client-server communication.
-- Draw a simple network/device communication diagram and complete the Week 2 network fundamentals worksheet.
+## Upcoming (Week 2)
+- IP addressing, DNS, ports, HTTP/HTTPS client-server communication, and network fundamentals worksheet.
