@@ -1,7 +1,6 @@
-# OpenHiringChallenge – EY + DSCI Cyber Security
+# Challenge 23: Cyber Security Hackathon
 
-**Challenge:** Challenge 23 – Cyber Security Hackathon  
-**Organizer:** EY + DSCI | **Domain:** Emerging Technologies
+**Organizer:** EY + DSCI | **Domain:** Domain 3 – Emerging Technologies
 
 ---
 

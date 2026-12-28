@@ -1,4 +1,4 @@
-# Week 1 – EY + DSCI Cyber Security Hackathon
+# Week 1 – Challenge 23: Cyber Security Hackathon
 
 **Goal:** Build computing & digital safety foundations, practise PowerShell CLI navigation, and maintain a project log.
 
