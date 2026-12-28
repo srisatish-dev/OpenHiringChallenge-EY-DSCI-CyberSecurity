@@ -25,7 +25,6 @@ This repository documents my independent work for **Challenge 23 – Cyber Secur
 ## 5. Repository Directory Structure
 ```text
 OpenHiringChallenge-EY-DSCI-CyberSecurity/
-├── .gitignore
 ├── README.md
 └── Week-1/
     ├── README.md
