@@ -26,7 +26,7 @@ OpenHiringChallenge-EY-DSCI-CyberSecurity/
 
 | Day | Topic | Files | Status |
 | :--- | :--- | :--- | :--- |
-| Day 1 | Computing & Digital Safety | `safety_fundamentals.md`, `security_habits.md` | Done |
+| Day 1 | Computing & Digital Safety | `safety_fundamentals.md`, `security_habits.md`, `day1_notes.md` | Done |
 | Day 2 | Tools & Lab Safety | `local_utilities.md`, `ethics_and_rules.md` | Done |
 | Day 3 | Hardware, OS & Files | `os_hardware_notes.md`, `host_info.ps1` | Done |
 | Day 4 | CLI & File Navigation | `sandbox_file_ops.ps1` | Done |
